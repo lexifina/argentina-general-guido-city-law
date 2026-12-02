@@ -1,0 +1,21 @@
+{
+ "corpus": "ar/buenos-aires/general-guido/acts",
+ "path": "argentina/buenos-aires/general-guido/acts",
+ "acts": 198,
+ "future_branch": "futuro",
+ "publisher": "Boletín Oficial Municipal de General Guido (SIBOM)",
+ "name": "General Guido",
+ "code": "AR-B-GENERAL-GUIDO",
+ "language": "es",
+ "coverage": "198 acts, 198 dated versions from 2017-04-15 to 2026-10-17; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2017-04-15",
+ "record_to": "2026-11-03",
+ "checked_on": "2026-11-03",
+ "record_note": "Publisher: Boletín Oficial Municipal de General Guido (SIBOM).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
